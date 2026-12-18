@@ -1,6 +1,6 @@
 # Events artwork
 
-From the Figma file `xx3Wl01iiG5MWSoqtC0vz8` ("test"), page "Home · Components and screen", the designer's frame `new events` (`31699:119704`, now the Events/Card set and "Events screen" `31714:4484`; the frame itself is deleted). Cut out
+From the Figma file `xZahhknu8LeJilker66t9W` ("test"), page "Home · Components and screen", the designer's frame `new events` (`31699:119704`, now the Events/Card set and "Events screen" `31714:4484`; the frame itself is deleted). Cut out
 of the Figma exports at one pixel per Figma pixel, as the Home's are (WebP for the pictures). The August card shows the Home event banner's
 pictures (`assets/home/banner-*.webp`), the event's title (Trove/Title, text: `app/src/ui/trove-title.js`) and the Trove's emerald
 (`assets/trove/emerald.webp`).

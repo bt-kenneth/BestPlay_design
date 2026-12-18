@@ -1,4 +1,4 @@
-/* Help, from the Figma page "Home - Help" (file xx3Wl01iiG5MWSoqtC0vz8; the designer's page is "Chatbot" in Best-Play_App): the Profile tab,
+/* Help, from the Figma page "Home - Help" (file xZahhknu8LeJilker66t9W; the designer's page is "Chatbot" in Best-Play_App): the Profile tab,
    the Help home (Ask Besty, the popular questions), All questions with its search, an answer page for each question with "Did this fix
    it?", and the chat with Besty, with its round chat button over the lists. core/help.js has the questions, the answers and what Besty
    says; help.css says how it is sized (Figma pixels times --u, 1080 wide).

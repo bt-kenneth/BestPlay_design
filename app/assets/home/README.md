@@ -1,6 +1,6 @@
 # Home artwork
 
-Exported from the Figma file `xx3Wl01iiG5MWSoqtC0vz8` ("test"), page "home", where our new Home is drawn (it is in Figma only, not in
+Exported from the Figma file `xZahhknu8LeJilker66t9W` ("test"), page "home", where our new Home is drawn (it is in Figma only, not in
 the code). What is left here is what the other screens use. The pictures are re-encoded here (WebP for the big ones, about 1.5x the size
 they are shown at), and anything that has to sit on art is cut out to transparent: Figma exports a node on an opaque light background,
 so the background is keyed back out and the soft edge is un-mixed from it.

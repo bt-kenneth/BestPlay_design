@@ -7,7 +7,7 @@ export const FLOW = {
  "summary": "A new player's first minutes on the Home, paying real cash: a tour of the Home's head, the card lit, the welcome reward with its bills flying to the bars, the coach on the first cash out's bar and the ask for notifications, then sets of three tasks (other games to play, boosters to use), one set after another, then Mission complete; once it is claimed the card's $5 is collected and the card goes. A bar on the Home fills up to the first cash out, $10.",
  "about": "The onboarding flow, once: its words and amounts. tools/build.py turns it into app/src/core/onboarding-flow.js, which the web app reads; it is generated, so change the flow here and run `python3 tools/build.py`. Layout and motion stay in the app. In a string, **words** are bold (the green accent on the coach lines) and *words* the gold one; the app fills in the {braces}. store is the line over the dim while a game opens in the App Store ({game}), open the one while a game the player already has opens, video.title the one while a rewarded video plays (the Treasure Trove and the Cash Roulette show it too). Everything else is cash: the onboarding's tasks and the first cash out.",
  "figma": {
-  "fileKey": "xx3Wl01iiG5MWSoqtC0vz8",
+  "fileKey": "xZahhknu8LeJilker66t9W",
   "file": "test",
   "page": "Home - First cash out current",
   "pageNode": "32518:34576"

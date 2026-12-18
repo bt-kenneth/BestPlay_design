@@ -1,5 +1,5 @@
 /* Help (screens/help-ui.js, the words in core/help.js): the Profile tab, the Help home, All questions, an answer, the chat with Besty and the
-   round chat button. It is the Figma page "Home - Help" (file xx3Wl01iiG5MWSoqtC0vz8), drawn the Home's way (home.css): every size is a
+   round chat button. It is the Figma page "Home - Help" (file xZahhknu8LeJilker66t9W), drawn the Home's way (home.css): every size is a
    Figma pixel times --u, one Figma pixel at the width the screen has (the screens are 1080 wide in Figma), every colour is the shared
    palette (palette.css, --p-...) as Figma names it, and every text is on a Figma text style (font: weight calc(size * --u)).
    The heroes are placed with Figma's numbers (.f and .t, home.css); the rest follows Figma's auto layout: each row's gap above it is its

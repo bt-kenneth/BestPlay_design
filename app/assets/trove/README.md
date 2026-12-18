@@ -1,6 +1,6 @@
 # Treasure Trove artwork
 
-From the Figma file `xx3Wl01iiG5MWSoqtC0vz8` ("test"), page "Home · Components and screen": the components of the event's page
+From the Figma file `xZahhknu8LeJilker66t9W` ("test"), page "Home · Components and screen": the components of the event's page
 (Trove/Header, Trove/Emerald Box, Trove/See previous rewards and Trove/Game card, section `31712:2405`) and of its flow (Trove/Share block,
 Trove/Popup card, Trove/Popup, Trove/Prize, section `32188:10306`). The header's forest is the Home event banner's,
 `assets/home/banner-bg.webp`; its title is text (Trove/Title) and its hills and leaves, the popup card's hill and the bell (Trove/Bell)

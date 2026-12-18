@@ -4,7 +4,7 @@
  "name": "Cash out",
  "summary": "Turning rewards into money: the Cash out button on the Home, one sheet that says where the player stands, the History of payouts, and the sheet that says the money is on its way.",
  "about": "The cash-out flow, once. Copy, amounts, the history rows, the timers, the scenarios and the order of the states, as the Figma page Home - Cash out draws them (the page is the source of truth: change a frame there, then here). tools/build.py turns it into app/src/core/cashout-flow.js, which the web app reads; it is generated, so change the flow here and run `python3 tools/build.py`. Layout and motion stay in the app. In a string, **words** are bold. {amount} is the balance as money ($2.81), {convert} the Home's Converts in time as a phrase (3h 45m) and {wait} the same countdown as a clock (2:25:15), until the stars have converted: one timer, the Home's (app/src/core/clock.js, \"convert\"), so the sheet and the Home never differ; the app fills them in. Amounts are dollars, timers seconds.",
- "figma": {"fileKey": "xx3Wl01iiG5MWSoqtC0vz8", "file": "test", "page": "Home - Cash out", "pageNode": "31627:821"},
+ "figma": {"fileKey": "xZahhknu8LeJilker66t9W", "file": "test", "page": "Home - Cash out", "pageNode": "31627:821"},
  "currency": "USD",
  "sheets": {
   "earned": {"eyebrow": "Well done!", "amount": "{amount}", "sub": "Earned and ready to cash out.", "history": true, "info": true, "primary": "Cash out", "secondary": "Keep playing"},

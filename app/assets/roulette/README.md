@@ -1,6 +1,6 @@
 # Cash Roulette pictures
 
-From the Figma file `xx3Wl01iiG5MWSoqtC0vz8` ("test"), page "Home - Roulette" (`31920:115768`), the designer's frame "Chash Roulette main
+From the Figma file `xZahhknu8LeJilker66t9W` ("test"), page "Home - Roulette" (`31920:115768`), the designer's frame "Chash Roulette main
 v1" (`31920:116484`). The wheel itself is not a picture any more: it is built from its parts (Roulette/Wheel, Section, Wedge, Rim, Light,
 Pin, in `app/src/screens/roulette-parts.js` and `app/roulette.css`), so it can turn. Only the illustrations stay pictures, as
 illustrations do; in Figma they are the image fills of Roulette/Hub and Roulette/Super Spin. The coin and the money on the sections are the

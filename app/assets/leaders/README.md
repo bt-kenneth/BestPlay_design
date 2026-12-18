@@ -1,6 +1,6 @@
 # Leaderboard artwork
 
-From the Figma file `xx3Wl01iiG5MWSoqtC0vz8` ("test"), page "Home · Components and screen", frame `leaderbords` (`31658:115671`). Cut
+From the Figma file `xZahhknu8LeJilker66t9W` ("test"), page "Home · Components and screen", frame `leaderbords` (`31658:115671`). Cut
 out of the Figma exports at one pixel per Figma pixel (WebP).
 
 | File | Figma node |

@@ -1,6 +1,6 @@
 /* The referral program in the app (screens/referral-ui.js, logic in core/referral.js): the invite banner on the Home, the three pages and the
    layer over everything. It is the Figma section "Referral components" and the screens "Referral screens" on the page "Engage · Referral
-   flow" (file xx3Wl01iiG5MWSoqtC0vz8), drawn the Home's way (home.css): every size is a Figma pixel times --u, one Figma pixel at the width
+   flow" (file xZahhknu8LeJilker66t9W), drawn the Home's way (home.css): every size is a Figma pixel times --u, one Figma pixel at the width
    the screen has (the pages are 1080 wide in Figma; the banner sits on the Home, 1074 wide, in the Home's own --u), every colour is the
    shared palette (palette.css, --p-...) as Figma names it, and every text is on a Figma text style (font: weight calc(size * --u)).
    Pieces of the header and the banner are placed with Figma's numbers (.f and .t, home.css); the rest follows Figma's auto layout: each

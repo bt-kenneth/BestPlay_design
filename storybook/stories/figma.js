@@ -5,7 +5,7 @@
 import snap from "../../design-system/figma-home/snapshot.json";
 import cashout from "../../design-system/figma-home/cashout-components.json";
 
-export const FILE = "xx3Wl01iiG5MWSoqtC0vz8";
+export const FILE = "xZahhknu8LeJilker66t9W";
 export const link = (id) => `https://www.figma.com/design/${FILE}/?node-id=${id.replace(":", "-")}`;
 const esc = (s) => String(s).replace(/([*_<>])/g, "\\$1");
 
